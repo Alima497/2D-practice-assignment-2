@@ -13,7 +13,7 @@ public class CountValuesInRange {
                 count++;
             }
         }
-        System.out.println("Count of integers between from 10 to 20");
+        System.out.println("Count of integers between from 10 to 20"+count);
         scanner.close();
 
     }
